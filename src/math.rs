@@ -1,7 +1,7 @@
 //! Math utilities for gizmo hit testing and intersection calculations.
 
-use bevy::math::Ray3d;
 use bevy::prelude::*;
+use bevy::shape::Ray3d;
 
 /// Threshold for considering vectors as parallel or zero-length.
 const EPSILON: f32 = 1e-6;

@@ -19,6 +19,7 @@ A transform gizmo plugin for [Bevy](https://bevyengine.org/) that provides inter
 
 | bevy_transform_tools version | Supported Bevy version |
 |-----------------------------|------------------------|
+| Local workspace source      | 0.20.x                 |
 | 0.3.0                       | 0.19.x                 |
 | 0.2.0                       | 0.18.x                 |
 | 0.1.0                       | 0.17.x                 |
